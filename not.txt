@@ -1,0 +1,24 @@
+npm install firebase
+
+
+// Import the functions you need from the SDKs you need
+import { initializeApp } from "firebase/app";
+import { getAnalytics } from "firebase/analytics";
+// TODO: Add SDKs for Firebase products that you want to use
+// https://firebase.google.com/docs/web/setup#available-libraries
+
+// Your web app's Firebase configuration
+// For Firebase JS SDK v7.20.0 and later, measurementId is optional
+const firebaseConfig = {
+  apiKey: "AIzaSyBs6TAGLEyNSISTBX-z0pub6kwnXF_c5gA",
+  authDomain: "yemektarifi-67ae6.firebaseapp.com",
+  projectId: "yemektarifi-67ae6",
+  storageBucket: "yemektarifi-67ae6.firebasestorage.app",
+  messagingSenderId: "914871890093",
+  appId: "1:914871890093:web:493803994f4133cca45624",
+  measurementId: "G-YJQB50M04N"
+};
+
+// Initialize Firebase
+const app = initializeApp(firebaseConfig);
+const analytics = getAnalytics(app);
